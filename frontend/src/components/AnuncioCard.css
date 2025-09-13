@@ -1,0 +1,55 @@
+/* Adicione estas classes no final do seu arquivo src/components/AnuncioCard.css */
+
+.card-anunciante-info {
+  margin-bottom: 1rem;
+}
+
+.card-anunciante {
+  font-size: 0.9rem;
+  font-weight: 700; /* Dando mais destaque ao nome */
+  color: #333;
+  margin: 0;
+}
+
+.card-localizacao {
+  font-size: 0.8rem;
+  color: #666;
+  margin: 0;
+}
+
+.card-whatsapp-btn {
+  display: block;
+  width: 100%;
+  padding: 0.75rem;
+  margin-top: auto;
+  background-color: #25d366; /* Cor oficial do WhatsApp */
+  color: white;
+  text-align: center;
+  font-weight: bold;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background-color 0.2s;
+  box-sizing: border-box; /* Garante que o padding não quebre o layout */
+}
+
+.card-whatsapp-btn:hover {
+  background-color: #1dae54; /* Um tom mais escuro para o hover */
+}
+
+.anuncio-card {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  display: flex; /* <-- MODIFICAÇÃO */
+  flex-direction: column; /* <-- MODIFICAÇÃO */
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+  cursor: pointer;
+}
+
+.card-conteudo {
+  padding: 1rem;
+  display: flex; /* <-- MODIFICAÇÃO */
+  flex-direction: column; /* <-- MODIFICAÇÃO */
+  flex-grow: 1; /* <-- ESSA É A PROPRIEDADE MÁGICA! Faz este elemento crescer */
+}

@@ -1,0 +1,24 @@
+/* src/index.css */
+
+/* 1. Importa a fonte Lato do Google Fonts com diferentes pesos (fino, normal, negrito) */
+@import url("https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap");
+
+/* 2. Aplica um reset de estilo básico e define a fonte padrão para todo o site */
+body {
+  /* Define 'Lato' como a fonte principal. Se ela não carregar, o navegador usará uma fonte sans-serif padrão. */
+  font-family: "Lato", sans-serif;
+
+  margin: 0; /* Remove margens padrão do navegador */
+  padding: 0;
+  box-sizing: border-box; /* Melhora o cálculo de tamanho dos elementos */
+  -webkit-font-smoothing: antialiased; /* Melhora a renderização da fonte em alguns navegadores */
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f4f4f4; /* Um cinza claro para o fundo do site */
+  color: #333; /* Cor de texto padrão com bom contraste */
+}
+
+/* Garante que links não tenham a decoração padrão (sublinhado) */
+a {
+  text-decoration: none;
+  color: inherit; /* Herda a cor do elemento pai */
+}
